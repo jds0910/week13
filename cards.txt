@@ -1,0 +1,5 @@
+Java|A programming language
+JVM|Java Virtual Machine
+OOP|Object-Oriented Programming
+ArrayList|Resizable array structure
+Exception|Runtime error handling mechanism
